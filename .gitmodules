@@ -1,9 +1,9 @@
 [submodule "coducate"]
 	path = coducate
-	url = git@github.com:madbeamer/coducate.git
+	url = git@github.com:ETH-PEACH-Lab/coducate.git
 [submodule "coducate-frontend"]
 	path = coducate-frontend
-	url = git@github.com:madbeamer/coducate-frontend.git
+	url = git@github.com:ETH-PEACH-Lab/coducate-frontend.git
 [submodule "coducate-backend"]
 	path = coducate-backend
-	url = git@github.com:madbeamer/coducate-backend.git
+	url = git@github.com:ETH-PEACH-Lab/coducate-backend.git
